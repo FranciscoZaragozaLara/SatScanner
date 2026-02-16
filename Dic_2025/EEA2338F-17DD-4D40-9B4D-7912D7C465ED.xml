@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?><cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Serie="BB" Folio="2437317" Fecha="2025-12-28T16:33:52" FormaPago="01" NoCertificado="00001000000702691838" SubTotal="539.66" Moneda="MXN" Total="626.00" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" LugarExpedicion="45430" Sello="Ju9HMDzoGUzSTC9/JoTDp/YYMcwsVrft26OtPYmc45r9EKQWWXlNebtZDp0KCBcujEQF1SjIUU2R/jAyXHoE/xdFgypRxDJXvQPQjt62DswXfmcrihA8GLu9cer5KhCC0PfMRPlGMWBs50aB0jjm2tnxGosWRRfYkIFvOrYKzv3EkIhYc/JzaF5U96EMsTA1t29BPYN8J2vAnvzKAIwn4bu4tRLN79tLxLwkJfuadZi8md4ioMuubZnexVPvOzCIwQyj7H/8pLDuiLj9xlnSv77XY+H8PgSyTFydUx9HW/lK2g+PyIhqaAO3tigq8qCXeg7m1CdJ/hEq0iDj12ECmA==" Certificado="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">
+  <cfdi:Emisor Rfc="RCO0708136F7" Nombre="RED DE CARRETERAS DE OCCIDENTE" RegimenFiscal="601" />
+  <cfdi:Receptor Rfc="ZALF820930341" Nombre="FRANCISCO ZARAGOZA LARA" DomicilioFiscalReceptor="37138" RegimenFiscalReceptor="612" UsoCFDI="G03" />
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="95111603" Cantidad="1.000000" ClaveUnidad="C62" Descripcion="PEAJE CORRESPONDIENTE AL CRUCE NRU: 28200519768416909058 FECHA: 2025-12-26T16:29:56Z CASETA LEON A" ValorUnitario="153.450000" Importe="153.450000" NoIdentificacion="28200519768416909058_109983893" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="153.45" TipoFactor="Tasa" Impuesto="002" Importe="24.55" TasaOCuota="0.160000" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="95111603" Cantidad="1.000000" ClaveUnidad="C62" Descripcion="PEAJE CORRESPONDIENTE AL CRUCE NRU: 25650775193716843013 FECHA: 2025-12-26T14:52:10Z CASETA TEPATITLAN A" ValorUnitario="212.070000" Importe="212.070000" NoIdentificacion="25650775193716843013_109964553" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="212.07" TipoFactor="Tasa" Impuesto="002" Importe="33.93" TasaOCuota="0.160000" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="95111603" Cantidad="1.000000" ClaveUnidad="C62" Descripcion="PEAJE CORRESPONDIENTE AL CRUCE NRU: 85230688604316908804 FECHA: 2025-12-26T15:16:51Z CASETA JALOSTOTITLAN A" ValorUnitario="174.140000" Importe="174.140000" NoIdentificacion="85230688604316908804_109960824" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="174.14" TipoFactor="Tasa" Impuesto="002" Importe="27.86" TasaOCuota="0.160000" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="86.34">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="539.66" TipoFactor="Tasa" Impuesto="002" Importe="86.34" TasaOCuota="0.160000" />
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+<cfdi:Complemento>
+        <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="eea2338f-17dd-4d40-9b4d-7912d7c465ed" RfcProvCertif="SNF171020F3A" FechaTimbrado="2025-12-28T16:33:53" SelloCFD="Ju9HMDzoGUzSTC9/JoTDp/YYMcwsVrft26OtPYmc45r9EKQWWXlNebtZDp0KCBcujEQF1SjIUU2R/jAyXHoE/xdFgypRxDJXvQPQjt62DswXfmcrihA8GLu9cer5KhCC0PfMRPlGMWBs50aB0jjm2tnxGosWRRfYkIFvOrYKzv3EkIhYc/JzaF5U96EMsTA1t29BPYN8J2vAnvzKAIwn4bu4tRLN79tLxLwkJfuadZi8md4ioMuubZnexVPvOzCIwQyj7H/8pLDuiLj9xlnSv77XY+H8PgSyTFydUx9HW/lK2g+PyIhqaAO3tigq8qCXeg7m1CdJ/hEq0iDj12ECmA==" NoCertificadoSAT="00001000000518812364" SelloSAT="jlM6iXx+jT7hc6r4YOzlnbNN++BnkfnBA0SNWTvN5vfpywOAKspM/4iIUfXJzVFXuMDApn5tdaCopEwqe5eLP8TeCbvc7yz+yF/XlcYBoW2S8i1C1IHFDKW44OcPt7u3tUxgGUtcuddmpnpvMK2MjEO7ZqYDmI2C/bkR/p1SvoivMSpdbHQVQQYKXV2HbIpma3QVWAFP6C9FSChAe7YoCsedbV6jdQ5Hcy8GIPTIYGcjmcUvxDGtrGp44K7bOE/2YOMLbJCkbl/tBUrfYdKlKw8PwgPKO7bPTEbUiUx7YufQ1wHmuVfPAppOaVVR3ar6KqWWK8y8Ehg6t+JbawDv1A==" />
+    </cfdi:Complemento></cfdi:Comprobante>

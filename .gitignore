@@ -1,0 +1,31 @@
+# Entorno virtual Python
+.venv/
+venv/
+env/
+
+# Archivos generados por el script
+output.json
+output.xlsx
+~$*.xlsx
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.egg-info/
+dist/
+build/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
