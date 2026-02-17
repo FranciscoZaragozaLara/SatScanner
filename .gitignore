@@ -9,6 +9,10 @@ output.xlsx
 ~$*.xlsx
 ~$*
 
+# Exportes / descargas CFDI y resultados
+CFDI_*.zip
+Resultados.pdf
+
 # Python
 __pycache__/
 *.py[cod]
